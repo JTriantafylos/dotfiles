@@ -1,0 +1,6 @@
+# Ensure text is readable on the highlighted cursor line.
+color cursor      black green
+color cursor-blur black green dim
+# Ensure text is readable on the title bar.
+color title-focus black blue
+color title-blur  black blue dim
