@@ -1,0 +1,105 @@
+config_version = 20
+
+[bar.default]
+background_opacity = 0.35
+capsule = true
+center = [ "clock", "taskbar", "date" ]
+end = [ "media", "group:g3", "tray", "volume", "group:g1", "group:g2" ]
+margin_ends = 0
+position = "bottom"
+start = [ "launcher", "workspaces" ]
+
+    [bar.default.dead_zone.actions]
+    scroll_down = "workspace-switch next"
+    scroll_up = "workspace-switch prev"
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "network", "privacy", "bluetooth" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g2"
+    members = [ "notifications", "session" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g3"
+    members = [ "sysmon", "ram" ]
+    opacity = 1.0
+    padding = 6.0
+
+[control_center]
+    [control_center.calendar]
+    show_events_card = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+[desktop_widgets]
+enabled = false
+
+[lockscreen_widgets]
+enabled = false
+
+[nightlight]
+enabled = true
+temperature_night = 5000
+
+[shell]
+clipboard_enabled = false
+clipboard_keep_from_closed_apps = false
+
+    [shell.animation]
+    speed = 2.0
+
+[theme]
+builtin = "Catppuccin"
+source = "builtin"
+wallpaper_scheme = "soft"
+
+[widget.clock]
+format = "{:%I:%M:%S %p}"
+
+[widget.date]
+format = "{:%Y-%m-%d}"
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.ram]
+stat = "ram_pct"
+
+[widget.sysmon]
+show_cpu_cores = true
+
+[widget.taskbar]
+icon_scale = 1.35
+show_active_indicator = false
+show_running = false
